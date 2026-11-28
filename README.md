@@ -18,7 +18,7 @@ Kliknij **Wybierz zdjęcie**. Przy pierwszym uruchomieniu pobierze się gotowy m
 ### Wariant A: gotowy zbiór (najszybciej)
 1. Otwórz https://universe.roboflow.com/objectdetectionlearning-4empo/fridgefooddetection-cxnl3
    (zdjęcia składników w lodówce, autor: Karel Cornelis, licencja MIT).
-2. Pobierz zbiór w formacie **YOLO** (np. YOLOv8) jako plik zip (może wymagać darmowego konta).
+2. Pobierz zbiór w formacie **YOLO26** jako plik zip (może wymagać darmowego konta).
 3. `python prepare_data.py C:\sciezka\do\paczki.zip`
 
 ### Wariant B: własne zdjęcia
